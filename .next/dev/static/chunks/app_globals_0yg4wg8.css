@@ -1,0 +1,69 @@
+/* [project]/app/globals.css [app-client] (css) */
+body {
+  background-color: #f9f9f9;
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.product-grid {
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 20px 0;
+  display: grid;
+}
+
+.product-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 2px 4px #0000000d;
+}
+
+.product-image img {
+  object-fit: cover;
+  border-radius: 4px;
+  width: 100%;
+  height: 200px;
+}
+
+.product-price {
+  color: #333;
+  font-weight: bold;
+}
+
+.out-of-stock {
+  opacity: .5;
+}
+
+.badge {
+  border-radius: 4px;
+  margin-top: 8px;
+  padding: 4px 12px;
+  font-size: .85rem;
+  font-weight: bold;
+  display: inline-block;
+}
+
+.badge-in-stock {
+  color: #155724;
+  background-color: #d4edda;
+}
+
+.badge-out-of-stock {
+  color: #721c24;
+  background-color: #f8d7da;
+}
+
+/*# sourceMappingURL=app_globals_0yg4wg8.css.map*/

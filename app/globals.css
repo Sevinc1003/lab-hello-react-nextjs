@@ -1,0 +1,71 @@
+/* Ümumi sadə dizayn */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background-color: #f9f9f9;
+}
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* Məhsulların yan-yana düzülməsi üçün grid sistemi */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 20px 0;
+}
+
+/* Kartın öz dizaynı */
+.product-card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.product-image img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.product-price {
+  font-weight: bold;
+  color: #333;
+}
+
+/* Stokda olmayan məhsullar üçün şəffaflıq */
+.out-of-stock {  
+  opacity: 0.5;
+} 
+
+/* Nişanlar (Badges) */
+.badge {  
+  display: inline-block;  
+  padding: 4px 12px;  
+  border-radius: 4px;  
+  font-size: 0.85rem;  
+  font-weight: bold;  
+  margin-top: 8px;
+} 
+
+.badge-in-stock {  
+  background-color: #d4edda;  
+  color: #155724;
+} 
+
+.badge-out-of-stock {  
+  background-color: #f8d7da;  
+  color: #721c24;
+}

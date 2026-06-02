@@ -1,0 +1,11 @@
+{"timestamp":"00:00:02.145","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:02:06.145","source":"Server","level":"LOG","message":"○ Compiling / ..."}
+{"timestamp":"00:02:07.992","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:07:16.643","source":"Server","level":"LOG","message":"✓ Compiled in 1198ms"}
+{"timestamp":"00:07:17.922","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/layout\""}
+{"timestamp":"00:07:18.622","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/layout\""}
+{"timestamp":"00:07:22.242","source":"Browser","level":"ERROR","message":"uncaughtError: Error: The default export is not a React Component in \"/layout\""}
+{"timestamp":"00:07:22.252","source":"Server","level":"ERROR","message":"[browser] \"\\u001b[31mUncaught Error: The default export is not a React Component in \\\"/layout\\\"\\u001b[39m\""}
+{"timestamp":"00:07:22.252","source":"Browser","level":"ERROR","message":"\u001b[31mUncaught Error: The default export is not a React Component in \"/layout\"\u001b[39m"}
+{"timestamp":"00:07:23.452","source":"Server","level":"LOG","message":"✓ Compiled in 152ms"}
+{"timestamp":"00:07:33.032","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
